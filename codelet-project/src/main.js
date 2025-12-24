@@ -41,7 +41,13 @@ document.querySelector('#app').innerHTML = `
         <p class="p2">View how well you’re doing and where you</br> can improve</p>
       </div>
     </div>
-  </div>
+    <footer>
+      <p class="p3">Home</p>
+      <p class="p3">Terms & Conditions</p>
+      <p class="p3">Privacy Policy</p>
+      <p class="p3">Leave Feedback</p>
+    </footer>
+    </div>
 `
 
 setupCounter(document.querySelector('#counter'))
