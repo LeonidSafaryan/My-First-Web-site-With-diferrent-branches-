@@ -24,6 +24,23 @@ document.querySelector('#app').innerHTML = `
         </div>
       </div>
     </header>
+    <div id="div">
+      <div class="div1">
+        <img src="https://codelet.app/icons/bird.png" class="icon" />
+        <h1>Learn anywhere</h1>
+        <p class="p2">Practice coding questions anywhere and</br> anytime</p>
+      </div>
+      <div class="div1">
+        <img src="https://codelet.app/icons/mobile.png" class="icon" />
+        <h1>Master The Process</h1>
+        <p class="p2">Become an expert at identifying and</br> analyzing core patterns and approaches</p>
+      </div>
+      <div class="div1">
+        <img src="https://codelet.app/icons/analytics.png" class="icon" />
+        <h1>View Your Progress</h1>
+        <p class="p2">View how well you’re doing and where you</br> can improve</p>
+      </div>
+    </div>
   </div>
 `
 

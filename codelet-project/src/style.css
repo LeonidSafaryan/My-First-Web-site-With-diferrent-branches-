@@ -46,3 +46,24 @@
   color: black;
   opacity: 0.5;
 }
+#div{
+  background-color: rgb(204, 198, 198);
+  display: inline-flex;
+  justify-content: space-between;
+  width: 100%;
+}
+.div1{
+  display: inline-block;
+}
+.icon{
+  width: 200px;
+  height: 150px;
+}
+.p2{
+  text-align: center;
+  font-size: 18px;
+
+}
+h1{
+  text-align: center;
+}
